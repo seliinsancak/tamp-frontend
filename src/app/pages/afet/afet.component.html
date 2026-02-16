@@ -1,0 +1,19 @@
+<h2>Afet Yönetimi</h2>
+
+<input [(ngModel)]="ad" placeholder="Afet Adı">
+
+<select [(ngModel)]="mudahaleSeviyesi">
+  <option value="0">Yerel S1</option>
+  <option value="1">Bölgesel S2</option>
+  <option value="2">Ulusal S3</option>
+</select>
+
+<button (click)="create()">Ekle</button>
+
+<hr>
+
+<ul>
+  <li *ngFor="let a of afetler">
+    {{a.ad}} - {{a.mudahaleSeviyesi}}
+  </li>
+</ul>
